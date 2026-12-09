@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.aesthora.twa",
+        "sha256_cert_fingerprints": ["E9:63:30:1A:BC:78:19:1E:54:FB:25:84:61:0F:5B:A0:D2:33:84:07:29:21:59:65:F9:69:A0:B2:64:1A:84:54"]
+      }
+    }]
